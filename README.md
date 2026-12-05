@@ -1,11 +1,1 @@
-# Hi, I'm Ammar Nadeem
-
-Software Engineering Student @ UMT Lahore | Aspiring Backend Developer
-
-Building clean, reliable backends — one API at a time.
-
-**Skills:** Python • SQL • C++ • Java (basic) • REST APIs
-**Currently learning:** Git & GitHub
-**Open to:** Remote internships
-
-**LinkedIn:** https://www.linkedin.com/in/ammar-nadeem-774a4a3b9
+IyBIaSwgSSdtIEFtbWFyIE5hZGVlbQoKU29mdHdhcmUgRW5naW5lZXJpbmcgU3R1ZGVudCAoNXRoIFNlbWVzdGVyKSBAIFVNVCBMYWhvcmUgfCBBc3BpcmluZyBCYWNrZW5kIERldmVsb3BlcgoKQnVpbGRpbmcgY2xlYW4sIHJlbGlhYmxlIGJhY2tlbmRzIOKAlCBvbmUgQVBJIGF0IGEgdGltZS4KCiAqKlNraWxsczoqKiBQeXRob24g4oCiIFNRTCDigKIgQysrIOKAoiBKYXZhIChiYXNpYykg4oCiIFJFU1QgQVBJcwogKipDdXJyZW50bHkgbGVhcm5pbmc6KiogR2l0ICYgR2l0SHViCiAqKk9wZW4gdG86KiogUmVtb3RlIGludGVybnNoaXBzCgogKipMaW5rZWRJbjoqKiBodHRwczovL3d3dy5saW5rZWRpbi5jb20vaW4vYW1tYXItbmFkZWVtLTc3NGE0YTNiOQo=
